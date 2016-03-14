@@ -1,5 +1,7 @@
 **14.03**
 
+1. Sprawdzić ile razy w tagach dane państwo (Polska, sąsiedzi) występuje = czy dane są wystarczające dla naszych potrzeb?
+2. Jakie tagi szczegółowe znajdywać, jeśli tych powyżej będzie wystarczająco?
 
 
 **7.03**
