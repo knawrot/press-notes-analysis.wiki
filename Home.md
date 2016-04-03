@@ -32,13 +32,15 @@ FROM (
 
 Statystyki te, jak wspomniano, obarczone są niestety pewnym błędem, wynikającym z tego, iż dla każdego kraju, którego dana notatka dotyczy, jest ona powielona w pliku. Problem polega na tym, że teksty tych notatek czasami nie są identyczne, w związku z czym w dalszym ciągu wyżej wymieniony SQL jest na nie podatny. Przykład:
 ```
-KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage boys 
-at the site of the former Auschwitz death camp on suspicion of stealing artifacts that 
-belonged to prisoners held there during World War Two. The two, both aged 17, WERE...
+KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage 
+boys at the site of the former Auschwitz death camp on suspicion of stealing 
+artifacts that belonged to prisoners held there during World War Two. 
+The two, both aged 17, WERE...
 
 vs
 
-KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage boys
-at the site of the former Auschwitz death camp on suspicion of stealing artifacts that 
-belonged to prisoners held there during World War Two. The two, both aged 17, ARE...
+KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage
+boys at the site of the former Auschwitz death camp on suspicion of stealing 
+artifacts that belonged to prisoners held there during World War Two. 
+The two, both aged 17, ARE...
 ```
