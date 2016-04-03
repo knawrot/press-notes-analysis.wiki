@@ -10,17 +10,35 @@ Poczyniliśmy własne próby zgromadzenia statystyk odnośnie Polski państw są
 
 | Kraj | Wystąpienia z tagiem | Ogółem |
 | ------------- |:-------------:| -----:|
-| Polska | 1 296 | 1 812 |
-| Niemcy | 5 970 | 9 667 |
-| Czechy | 417 | 510 |
+| Polska | 1 264 | 1 812 |
+| Niemcy | 5 763 | 9 667 |
+| Czechy | 393 | 510 |
 | Słowacja | 0 | 154 |
-| Ukraina | 17 148 | 32 367 |
-| Białoruś | 325 | 758 |
-| Litwa | 133 | 366 |
-| Rosja | 17 996 | 37 808 |
-| --- | --- | 453 484 |
+| Ukraina | 16 273 | 20 468 |
+| Białoruś | 321 | 532 |
+| Litwa | 131 | 230 |
+| Rosja | 17 185 | 23 605 |
+| --- | --- | 347 373 |
 
 Przykładowe zapytanie wykorzystane przy generowaniu naszych staystyk:
 ```sql
-SELECT COUNT(*) FROM (SELECT DISTINCT text2 FROM `rss_notes` WHERE tag_country='UKR' OR text2 like '%ukraine%' OR text2 like '%ukrainian%') AS a
+SELECT COUNT(*) 
+FROM (
+   SELECT DISTINCT text2 
+   FROM `rss_notes` 
+   WHERE tag_country='UKR' OR text2 like '%ukraine%' OR text2 like '%ukrainian%'
+) AS a
+```
+
+Statystyki te, jak wspomniano, obarczone są niestety pewnym błędem, wynikającym z tego, iż dla każdego kraju, którego dana notatka dotyczy, jest ona powielona w pliku. Problem polega na tym, że teksty tych notatek czasami nie są identyczne, w związku z czym w dalszym ciągu wyżej wymieniony SQL jest na nie podatny. Przykład:
+```
+KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage boys 
+at the site of the former Auschwitz death camp on suspicion of stealing artifacts that 
+belonged to prisoners held there during World War Two. The two, both aged 17, WERE...
+
+vs
+
+KRAKOW, Poland - Polish police said on Tuesday they had detained two British teenage boys
+at the site of the former Auschwitz death camp on suspicion of stealing artifacts that 
+belonged to prisoners held there during World War Two. The two, both aged 17, ARE...
 ```
