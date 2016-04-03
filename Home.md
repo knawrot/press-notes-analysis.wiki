@@ -10,12 +10,17 @@ Poczyniliśmy własne próby zgromadzenia statystyk odnośnie Polski państw są
 
 | Kraj | Wystąpienia z tagiem | Ogółem |
 | ------------- |:-------------:| -----:|
-| Polska | 1 296 | 2 508 |
-| Niemcy | 5 970 | 13 991 |
-| Czechy | 417 | 685 |
-| Słowacja | 0 | 284 |
+| Polska | 1 296 | 1 812 |
+| Niemcy | 5 970 | 9 667 |
+| Czechy | 417 | 510 |
+| Słowacja | 0 | 154 |
 | Ukraina | 17 148 | 32 367 |
 | Białoruś | 325 | 758 |
 | Litwa | 133 | 366 |
 | Rosja | 17 996 | 37 808 |
 | --- | --- | 453 484 |
+
+Przykładowe zapytanie wykorzystane przy generowaniu naszych staystyk:
+```sql
+SELECT COUNT(*) FROM (SELECT DISTINCT text2 FROM `rss_notes` WHERE tag_country='UKR' OR text2 like '%ukraine%' OR text2 like '%ukrainian%') AS a
+```
