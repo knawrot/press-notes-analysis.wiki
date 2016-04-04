@@ -1,3 +1,6 @@
+**04.04**
+1. Reszta słów kluczowych dla sąsiadów (szczególnie Ukraina i Rosja, z uwzględnieniem miast).
+
 **14.03**
 
 1. Sprawdzić ile razy w tagach dane państwo (Polska, sąsiedzi) występuje = czy dane są wystarczające dla naszych potrzeb?
