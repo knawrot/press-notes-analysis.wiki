@@ -1,7 +1,7 @@
 **04.04**
 
 1. Reszta słów kluczowych dla sąsiadów (szczególnie Ukraina i Rosja, z uwzględnieniem miast).
-2. Które tagi występują łącznie?
+2. Które tagi występują łącznie? Jakie państwa razem? Zrobić statystyki.
 
 **14.03**
 
