@@ -50,3 +50,5 @@ Lista słów kluczowych dla Rosji wraz z ilością wystąpień dla pierwszych 50
 48.   fight=772,
 49.   arm=760,
 50.   police=691,
+
+Jak widzimy większość tagów związanych jest z ukrainą i konfliktem tam panującym. Z innych głośnych spraw Rosji w tym okresie jest problem homoseksualizmu oraz igrzyska w Sochi.
