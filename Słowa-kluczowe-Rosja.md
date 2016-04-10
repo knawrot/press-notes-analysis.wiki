@@ -1,5 +1,6 @@
 Lista słów kluczowych dla Rosji wraz z ilością wystąpień dla pierwszych 50 tagów:
-1. ukraine=12710,
+1. ukraine=12710
+
 2.   moscow=8575,
 3.   putin=6886,
 4.   president=6798,
