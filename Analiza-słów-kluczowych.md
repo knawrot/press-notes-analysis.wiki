@@ -21,7 +21,7 @@ Według naszej wstępnej analizy najczęściej występujący w notatkach słowa 
 * komorowski - spotkania międzynarodowe, wypowiedzi prasowe
 
 ##Rosja
-Lista słów kluczowych dla Rosji wraz z ilością wystąpień dla pierwszych 50 tagów:
+Lista słów kluczowych dla Rosji wraz z ilością wystąpień:
 
 * ukraine (12710 wystąpień)
 * moscow (8575 wystąpień)
