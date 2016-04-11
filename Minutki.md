@@ -1,3 +1,8 @@
+**11.04**
+
+1. Reszta słów dla Ukrainy i pozostałych państw.
+2. Przeorganizować harmonogram.
+
 **04.04**
 
 1. Reszta słów kluczowych dla sąsiadów (szczególnie Ukraina i Rosja, z uwzględnieniem miast).
