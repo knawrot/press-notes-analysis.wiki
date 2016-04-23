@@ -68,7 +68,6 @@ Jak widzimy większość tagów związanych jest z ukrainą i konfliktem tam pan
 
 ##Ukraina
 Słowa kluczowe odnalezione dla Ukrainy, przefiltrowane po mało znaczących wyrazach:
-
 * russia (7952 wystąpień)
 * kiev (4396 wystąpień)
 * putin (2396 wystąpień)
