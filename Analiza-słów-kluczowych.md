@@ -145,3 +145,5 @@ Słowa kluczowe odnalezione dla Ukrainy, przefiltrowane po mało znaczących wyr
 * theukrainian (106 wystąpień)
 * interfax (105 wystąpień)
 * francois (101 wystąpień)
+
+Oczywiście, najbardziej znaczącym wydarzeniem jest tutaj konflikt z Rosją o Krym i wynikające z tego działania wojenne - ten temat to ponad 80% słów kluczowych. Spory rozgłos (ze względu na skład załogi i pasażerów, składających się z reprezentantów państw nie zamieszanych w konflikt na Ukrainie) zyskała tragedia samolotu lini Malaysia Airlines. Mowa o kontaktach z UE i liderami państw europejskich. Wielokrotnie pojawia się także Białoruś jako tło konfliktów z Rosją (miejsca ważniejszych spotkań przywódców na ziemi neutralnej, zbrojenia, decyzje i stanowiska).
