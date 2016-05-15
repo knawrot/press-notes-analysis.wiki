@@ -31,7 +31,7 @@ belarus |en_IND_hindti_int |4
 belarus |en_IND_tindia_int |5
 belarus |en_JPN_jatime_int |23
 belarus |en_MLT_tmalta_int |59
-.. |.. |..
+
 
 ## Powiązania z innymi państwami
 Sekcja ta ilustruje powiązania między państwami tj. które państwa występują łącznie w obrębie notatki. 
