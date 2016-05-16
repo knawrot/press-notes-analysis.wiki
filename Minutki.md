@@ -1,3 +1,6 @@
+**16.05**
+1. Statystyki
+
 **11.04**
 
 1. Reszta słów dla Ukrainy i pozostałych państw.
