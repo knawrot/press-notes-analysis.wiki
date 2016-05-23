@@ -3,8 +3,15 @@ Na podstawie utworzonej przez nas analizie słów kluczowych sporządzaliśmy ta
 
 ## Statystyki czasopism
 Część ta prezentuje wyniki kategoryzowane ze względu na czasopisma. Dla czytelności zaprezentowano tylko wyniki 3 czasopism:
-"AUSTRIA"
+
+1. "AUSTRA"
 ![wykres AUSTRIA](http://s33.postimg.org/c87hp8pjj/wykres_aus.jpg)
+
+2. "STARCA"
+![wykres KANADA](http://s33.postimg.org/kt0tgezpr/wykres_can.jpg)
+
+3. "AUSTRIA"
+![wykres WLKBRYT](http://s33.postimg.org/z0qi52cen/wykres_gbr.jpg)
 
 
 
