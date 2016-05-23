@@ -10,7 +10,7 @@ Część ta prezentuje wyniki kategoryzowane ze względu na czasopisma. Dla czyt
 2. "STARCA"
 ![wykres KANADA](http://s33.postimg.org/kt0tgezpr/wykres_can.jpg)
 
-3. "AUSTRIA"
+3. "DAILY TIMES"
 ![wykres WLKBRYT](http://s33.postimg.org/z0qi52cen/wykres_gbr.jpg)
 
 
