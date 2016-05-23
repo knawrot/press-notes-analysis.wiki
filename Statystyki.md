@@ -2,7 +2,7 @@
 Na podstawie utworzonej przez nas analizie słów kluczowych sporządzaliśmy tabelę mapującą tagi z notką prasową, jeśli notka zawiera dany tag. Takie zestawienie pozwala na dokładniejsze przyjrzenie się relacjom między sąsiadami oraz wszelakim tendencjom.
 
 ## Statystyki czasopism
-Część ta prezentuje wyniki kategoryzowane ze względu na czasopisma. Dla czytelności zaprezentowano tylko wyniki 3 czasopism:
+Część ta prezentuje wyniki kategoryzowane ze względu na czasopisma. Na wykresach widoczne są poszczególne słowa kluczowe wraz z ich popularnością w danej gazecie. Dla czytelności zaprezentowano tylko wyniki 3 czasopism:
 
 1. "AUSTRA"
 ![wykres AUSTRIA](http://s33.postimg.org/c87hp8pjj/wykres_aus.jpg)
